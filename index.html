@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reaction Dash</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+          <p id="game-title">Reaction Dash</p>
+      <div class = 'layout'>
+      <button class="top-btn start-page">Home</button>
+      <button class="theme-toggle top-btn">Switch to Light Mode</button>
+      </div>
+
+    <section id="intro-section" class="card">
+      <ul>
+        <li>Click as fast as you can when the color changes.</li>
+        <li>8 Total rounds</li>
+        <li>You'll lose points if you click early</li>
+        <li>Press <strong>Start Game</strong> when you're ready to begin!</li>
+      </ul>
+      <button id="start-btn" class="main-btn">Start Game</button>
+
+    </section>
+
+
+    <section id="game-section" class="game-area hidden">
+      <div id="game-status"></div>
+      <div class="buttons">
+              <div id="round-number">Round 1</div>
+              <button id="restart-btn" class="secondary-btn">Restart from round 1</button>
+      </div>
+
+    </section>
+
+
+    <section id="result-section" class="card hidden">
+      <h2>Game Over!</h2>
+      <div id="stats-output"></div>
+      <button id="play-again-btn" class="main-btn">Play Again</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
